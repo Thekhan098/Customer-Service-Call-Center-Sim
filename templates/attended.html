@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Attended Calls</h2>
+
+{% for call in calls %}
+<div class="card">
+    <p><strong>Name:</strong> {{ call[1] }}</p>
+    <p><strong>Issue:</strong> {{ call[2] }}</p>
+
+    <a href="/update/{{ call[0] }}/done">
+        <button>Done</button>
+    </a>
+
+    <a href="/update/{{ call[0] }}/waiting"
+       onclick="return confirm('Move call to On Hold?')">
+        <button>Waiting</button>
+    </a>
+</div>
+{% else %}
+<p>No attended calls</p>
+{% endfor %}
+
+{% endblock %}

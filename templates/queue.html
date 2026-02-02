@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Call Queue</h2>
+
+{% for call in calls %}
+<div class="card {% if call[3]=='Emergency' %}emergency{% endif %}">
+    <p><strong>Name:</strong> {{ call[1] }}</p>
+    <p><strong>Issue:</strong> {{ call[2] }}</p>
+    <p><strong>Priority:</strong> {{ call[3] }}</p>
+
+    <a href="/update/{{ call[0] }}/attend">
+        <button>Attend</button>
+    </a>
+</div>
+{% else %}
+<p>No calls in queue</p>
+{% endfor %}
+
+{% endblock %}

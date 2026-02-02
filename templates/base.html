@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Service Call Center</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <a class="{{ 'active' if active_page=='dashboard' else '' }}" href="/">Dashboard</a>
+    <a class="{{ 'active' if active_page=='queue' else '' }}" href="/queue">Queue</a>
+    <a class="{{ 'active' if active_page=='attended' else '' }}" href="/attended">Attended</a>
+    <a class="{{ 'active' if active_page=='on_hold' else '' }}" href="/on_hold">On Hold</a>
+    <a class="{{ 'active' if active_page=='history' else '' }}" href="/history">History</a>
+    <a class="{{ 'active' if active_page=='add_call' else '' }}" href="/add_call">Add Call</a>
+</nav>
+
+<div class="container">
+    {% block content %}{% endblock %}
+</div>
+
+</body>
+</html>

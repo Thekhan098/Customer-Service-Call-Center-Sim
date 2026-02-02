@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>Add New Call</h2>
+
+    <form method="post">
+        <input type="text" name="name" placeholder="Customer Name" required>
+        <input type="text" name="issue" placeholder="Issue Description" required>
+
+        <select name="priority">
+            <option value="Normal">Normal</option>
+            <option value="Emergency">Emergency</option>
+        </select>
+
+        <button type="submit">Add Call</button>
+    </form>
+</div>
+
+{% endblock %}

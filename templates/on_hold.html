@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>On Hold Calls</h2>
+
+{% for call in calls %}
+<div class="card hold">
+    <p><strong>Name:</strong> {{ call[1] }}</p>
+    <p><strong>Issue:</strong> {{ call[2] }}</p>
+
+    <a href="/update/{{ call[0] }}/done"
+       onclick="return confirm('Mark this call as completed?')">
+        <button>Done</button>
+    </a>
+</div>
+{% else %}
+<p>No calls on hold</p>
+{% endfor %}
+
+{% endblock %}

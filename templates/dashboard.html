@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card small center">
+    <h2>Dashboard Overview</h2>
+</div>
+
+<div class="card">
+    <p><strong>Normal Calls Waiting:</strong> {{ normal }}</p>
+    <p><strong>Emergency Calls Waiting:</strong> {{ emergency }}</p>
+    <p><strong>Attended Calls:</strong> {{ attended }}</p>
+</div>
+
+<div class="card">
+    <h3>About Us</h3>
+    <p>
+        Welcome to the Customer Service Call Center Simulator, a professional platform
+        designed to replicate real-world call center operations. This system efficiently
+        manages customer calls, prioritizes urgent requests, and maintains detailed logs.
+    </p>
+</div>
+
+<div class="card">
+    <h3>What We Do</h3>
+    <p>
+        We simulate realistic call workflows including queue handling, emergency
+        prioritization, call attendance, on-hold management, and historical record keeping.
+    </p>
+</div>
+
+{% endblock %}

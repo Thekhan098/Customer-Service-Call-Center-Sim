@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Call History</h2>
+
+{% for call in calls %}
+<div class="card history">
+    <p><strong>Name:</strong> {{ call[1] }}</p>
+    <p><strong>Issue:</strong> {{ call[2] }}</p>
+    <p><strong>Priority:</strong> {{ call[3] }}</p>
+</div>
+{% else %}
+<p>No completed calls</p>
+{% endfor %}
+
+{% endblock %}
